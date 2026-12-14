@@ -1,0 +1,5 @@
+{
+  "name": "dinac",
+  "version": "0.1.0",
+  "description": "dinac: compact json utility for bigint safe (typescript)"
+}
